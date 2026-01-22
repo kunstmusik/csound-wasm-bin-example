@@ -1,0 +1,114 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: #213547;
+  margin-bottom: 0.5rem;
+}
+
+.description {
+  color: #666;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.controls {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+}
+
+button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  background-color: #646cff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.1s;
+  font-weight: 500;
+}
+
+button:hover:not(:disabled) {
+  background-color: #535bf2;
+  transform: translateY(-1px);
+}
+
+button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.buffer-info {
+  background-color: #f0f7ff;
+  border: 1px solid #c3d9ff;
+  border-radius: 8px;
+  padding: 1.5rem;
+  width: 100%;
+  max-width: 600px;
+  text-align: left;
+}
+
+.buffer-info h3 {
+  margin-top: 0;
+  color: #213547;
+}
+
+.buffer-info p {
+  margin: 0.5rem 0;
+  color: #444;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+}
+
+.messages {
+  width: 100%;
+  max-width: 600px;
+  text-align: left;
+}
+
+.messages h3 {
+  color: #213547;
+  margin-bottom: 0.5rem;
+}
+
+.message-log {
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 1rem;
+  max-height: 400px;
+  overflow-y: auto;
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+}
+
+.message-entry {
+  color: #d4d4d4;
+  margin-bottom: 0.25rem;
+  line-height: 1.4;
+}
+
+.message-entry:nth-child(odd) {
+  background-color: rgba(255, 255, 255, 0.03);
+}
